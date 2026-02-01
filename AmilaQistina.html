@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Wishes Card</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffe4ec;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    max-width: 420px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    color: #c2185b;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #6a1b9a;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #c2185b;
+}
+
+/* Confetti */
+.confetti {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    top: -10px;
+    border-radius: 50%;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0.8;
+    }
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+    h1 { font-size: 34px; }
+    h2 { font-size: 18px; }
+    .gallery img { height: 140px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>HAPPY BIRTHDAY MY AMILA QISTINA! 🎂</h1>
+    <h2>
+       assalamualaikum kkmilaaa yang cantikkkk ! 
+       su nk oyk something nii , HAPPY BIRTHDAYYY KKMILA SAYANGG ❤️ 
+       may allah bless youuu , sweet twenty two girll 😂 
+       buleh dhtu nikoh tu MUAHAHAHA , nnti nk nikoh ajok tuu suu , 
+       jangei lupooo jangei wak senyakkk pulk eyyy , goodluck in your lifee kkmilaaa , 
+       su always doakan kkmilaaa , kkmila kno kuat tau , 
+       sokeyyy su ad ni haa nga kkmila walaupun jauh , su rinduuu sangat ii ko kkmilaa , 
+       su sayeii sangat ii ko kkmila , kkmila jangei tingga su auuu , 
+       semoga gp hk kkmila nk tercapai inshaa Allah , Allah perkenan kan doa kkmila , 
+       kkmila sabar tau Allah nk bg pelangi hk paling indah ko kkmila sbb tu Allah uji dulu kkmila , 
+       Allah uji sbb Allah sayeii , ingt tuuu , okey dh babaiii kkmilaa , 
+       meloveyouuuu 🤍 , memissyouuuuu 🩷 , muahhhh
+    </h2>
+
+    <div class="gallery">
+        <img src="imageQistina/bajuBelang.jpeg">
+        <img src="imageQistina/tudungBiru.jpeg">
+        <img src="imageQistina/tudungHitam.jpeg">
+        <img src="imageQistina/tudungPink.jpeg">
+        <img src="imageQistina/tudungCorak.jpeg">
+        <img src="imageQistina/bajuPutih.jpeg">
+    </div>
+</div>
+
+<script>
+function createConfetti() {
+    const confetti = document.createElement("div");
+    confetti.className = "confetti";
+    document.body.appendChild(confetti);
+
+    confetti.style.left = Math.random() * window.innerWidth + "px";
+    confetti.style.backgroundColor =
+        `hsl(${Math.random()*360},70%,60%)`;
+    confetti.style.animationDuration =
+        3 + Math.random()*3 + "s";
+
+    setTimeout(() => confetti.remove(), 6000);
+}
+setInterval(createConfetti, 250);
+</script>
+
+</body>
+</html>
